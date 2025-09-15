@@ -1,0 +1,115 @@
+.about-left img{
+    border-radius: 50%;
+    width: 250px;
+    height: 250px;
+    margin-top: 70px;
+    font-size: 90px;
+    font-weight: 600;
+}
+.about{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+  
+
+}
+.about-title{
+    position: relative;
+      /* text-decoration: underline; */
+      margin-bottom: 40px;
+
+}
+.about-title h2{
+    padding: 0px 30px;
+    font-size: 40px;
+    font-weight: 400;
+}
+.about-sec{
+    display: flex;
+    gap: 60px;
+}
+.about-right{
+    display: flex;
+    gap: 20px;
+    flex-direction: column;
+
+}
+.about-para{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    font-size: 20px;
+}
+.about-skills
+{
+    /* display: flex;
+    gap: 10px;
+    flex-direction: column; */
+    /* align-items: center; */
+    transition: 0.3s;
+}
+.about-skills p {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-weight: 500;
+  margin: 8px 0;
+}
+.about-skills hr {
+  flex: 1;
+  height: 6px;
+  border: none;
+  border-radius: 4px;
+  /* background: linear-gradient(90deg, #4cafef, #007bff); */
+  margin-left: 10px;
+      background:linear-gradient(267deg, #da7c25,#b923b9);
+
+}
+.about-acheivments{
+  display: flex;
+  width: 100%;
+  justify-content: center;
+  margin:30px 40px;
+
+}
+.about-acheivments{
+    font-size: 20px;
+}
+.about-skills:hover{
+    transform: scale(1.05);
+    transition: 0.3s;
+}
+@media(max-Width:758px){
+    .about{
+        gap: 80px;
+        margin: 50px 70px;
+        align-items: start;
+    }
+    .about-title h1{
+        font-size: 50px;
+        padding: 0px;
+    }
+    .about-title img{
+        width: 120px;
+        right: -20px;
+    }
+    .about-sec{
+        flex-direction: column;
+    }
+    .about-left{
+        display: none;
+    }
+    .about-para{
+        font-size: 18px;
+        line-height: 32px;
+    }
+    .about-skills{
+        gap: 20px;
+        align-items: center;
+
+    }
+    .about-skills p{
+        font-size: 20px;
+    }
+}

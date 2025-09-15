@@ -1,0 +1,48 @@
+.main-div{
+    display: flex;
+    width: 100%;
+    gap: 20px;
+    align-items: center;
+    justify-content: space-evenly;
+    margin: 10px 20px;
+    flex-wrap: wrap;
+}
+.subdiv{
+    border: 2px solid grey;
+    height: 350px;
+    width: 350px;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+
+}
+center{
+    font-size: 40px ;
+    font-weight: 300;
+}
+.subdiv img{
+    height: 200px;
+    width: 200px;
+    margin-top: 30px;
+}
+.subdiv p{
+    font-size: 25px;
+    margin-top: 10px;
+}
+.links {
+  margin-top: 10px;
+}
+
+.links a {
+  margin-right: 15px;
+  text-decoration: none;
+  color: white;
+  background: #0073e6;
+  padding: 6px 12px;
+  border-radius: 5px;
+}
+
+.links a:hover {
+  background: #005bb5;
+}
